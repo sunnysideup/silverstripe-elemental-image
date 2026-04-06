@@ -1,43 +1,43 @@
 {
-    "name": "dynamic/silverstripe-elemental-image",
-    "description": "A block to add a single image to your page.",
-    "license": "BSD-3-Clause",
-    "type": "silverstripe-vendormodule",
-    "keywords": [
-        "silverstripe",
-        "elemental",
-        "content",
-        "blocks",
-        "image"
-    ],
-    "authors": [
-        {
-            "name": "Dynamic",
-            "email": "dev@dynamicagency.com",
-            "homepage": "https://www.dynamicagency.com"
-        }
-    ],
-    "require": {
-        "dnadesign/silverstripe-elemental": "^5",
-        "silverstripe/framework": "^5"
-    },
-    "require-dev": {
-        "silverstripe/recipe-testing": "^3"
-    },
-    "minimum-stability": "dev",
-    "prefer-stable": true,
-    "autoload": {
-        "psr-4": {
-            "Dynamic\\Elements\\Image\\": "src/",
-            "Dynamic\\Elements\\Image\\Tests\\": "tests/"
-        }
-    },
-    "config": {
-        "process-timeout": 600
-    },
-    "extra": {
-        "branch-alias": {
-            "dev-master": "3.x-dev"
-        }
+  "name": "dynamic/silverstripe-elemental-image",
+  "description": "A block to add a single image to your page.",
+  "license": "BSD-3-Clause",
+  "type": "silverstripe-vendormodule",
+  "keywords": [
+    "silverstripe",
+    "elemental",
+    "content",
+    "blocks",
+    "image"
+  ],
+  "authors": [
+    {
+      "name": "Dynamic",
+      "email": "dev@dynamicagency.com",
+      "homepage": "https://www.dynamicagency.com"
     }
+  ],
+  "require": {
+    "dnadesign/silverstripe-elemental": "^5",
+    "silverstripe/framework": "^5"
+  },
+  "require-dev": {
+    "silverstripe/recipe-testing": "^3"
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true,
+  "autoload": {
+    "psr-4": {
+      "Dynamic\\Elements\\Image\\": "src/",
+      "Dynamic\\Elements\\Image\\Tests\\": "tests/"
+    }
+  },
+  "config": {
+    "process-timeout": 600
+  },
+  "extra": {
+    "branch-alias": {
+      "dev-master": "3.x-dev"
+    }
+  }
 }
